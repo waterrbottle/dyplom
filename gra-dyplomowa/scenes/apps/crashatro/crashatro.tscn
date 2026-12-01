@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://unwta1abi4du"]
+
+[ext_resource type="Script" uid="uid://n20dwjwtpjlq" path="res://scenes/apps/crashatro/crashatro.gd" id="1_xjyuu"]
+[ext_resource type="Texture2D" uid="uid://ce65cm4meiln3" path="res://assets/images/crashatro/perfect-green-grass-optimized.png" id="2_xjyuu"]
+
+[node name="Crashatro" type="Node2D" unique_id=1624206063]
+script = ExtResource("1_xjyuu")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1983544061]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=70442992]
+offset_right = 598.0
+offset_bottom = 389.0
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/ColorRect" unique_id=447247150]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_xjyuu")
+expand_mode = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/ColorRect" unique_id=1384738745]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -65.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Timer" type="Timer" parent="." unique_id=423182675]
+wait_time = 0.2
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

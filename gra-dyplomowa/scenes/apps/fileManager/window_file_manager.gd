@@ -169,6 +169,7 @@ func checkfornew():
 
 func update():
 	var corrupted = []
+	var hidden = []
 	print("time for file update!")
 	if mode == "desktop":
 		dirstring = "user://MyComputer/Desktop/"
@@ -190,6 +191,13 @@ func update():
 			if readfolderdata(fp) != null:
 
 				corrupted = readfolderdata(fp)["corruptedfiles"]
+
+
+			var fp2 = FileAccess.open(dirstring + file, FileAccess.READ)
+
+			if readfolderdata(fp2) != null:
+				if readfolderdata(fp2).has("hiddenfiles"):
+					hidden = readfolderdata(fp2)["hiddenfiles"]
 	
 	
 	dir.list_dir_begin()
@@ -198,6 +206,8 @@ func update():
 	for file: String in dir.get_files():
 		currentfles.append(file)
 		if (file.get_extension()) == "import" or  (file.get_extension()) == "uid" or(file.get_extension()) == "json" :
+			continue
+		if hidden.has(file):
 			continue
 		#var resource := load(dir.get_current_dir() + "/" + file)
 

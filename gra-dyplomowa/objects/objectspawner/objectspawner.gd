@@ -26,10 +26,12 @@ func _process(delta: float) -> void:
 func _on_timer_timeout() -> void:
 	if copyExistingObject == false:
 		if object == null:
-			Global.addwindow("uid://8ogs475b2e7p", "spawner error", {"text": "object is null", "bug": true}, null)
+			Global.bug("spawner: object is null")
+			
 			return
 	if timeBetweenSpawns == null:
-		Global.addwindow("uid://8ogs475b2e7p", "spawner error", {"text": "timer is not set", "bug": true}, null)
+		Global.bug("spawner: timer is not set")
+		
 		return
 	if objectlimit >= 0:
 		if $spawnedobjects.get_child_count() >= objectlimit:

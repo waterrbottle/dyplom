@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://clh8qtoa4kff7"]
+
+[ext_resource type="Script" uid="uid://dxserqcs1jwon" path="res://objects/reflector/reflector.gd" id="1_h10mv"]
+[ext_resource type="Texture2D" uid="uid://cgol60sfwfh5h" path="res://assets/images/randomshit/reflector-inside.png" id="2_b57jr"]
+[ext_resource type="Texture2D" uid="uid://c2xasbarbbdwy" path="res://assets/images/randomshit/reflector.png" id="3_b4all"]
+[ext_resource type="Texture2D" uid="uid://bfhq3x4wwdh5k" path="res://assets/images/randomshit/reflector-support.png" id="4_4fcdl"]
+[ext_resource type="Texture2D" uid="uid://b57h7ibco8x3g" path="res://assets/images/randomshit/New Project-9.png" id="5_h10mv"]
+
+[node name="Reflector" type="Node2D" unique_id=324229713]
+script = ExtResource("1_h10mv")
+color = Color(1, 0, 0, 1)
+rotationn = 40
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=817012396]
+modulate = Color(1, 0, 0, 1)
+texture_filter = 1
+rotation = 0.6981317
+texture = ExtResource("2_b57jr")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=143120827]
+texture_filter = 1
+rotation = 0.6981317
+texture = ExtResource("3_b4all")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=461678812]
+texture_filter = 1
+texture = ExtResource("4_4fcdl")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=82084501]
+position = Vector2(0, -1)
+rotation = -0.87266463
+color = Color(1, 0, 0, 1)
+energy = 6.25
+shadow_enabled = true
+shadow_filter = 1
+shadow_filter_smooth = 2.3
+texture = ExtResource("5_h10mv")
+texture_scale = 12.55

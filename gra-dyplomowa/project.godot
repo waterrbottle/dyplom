@@ -42,7 +42,8 @@ window/per_pixel_transparency/allowed=true
 folder_colors={
 "res://MyComputer/": "yellow",
 "res://assets/": "blue",
-"res://objects/": "red"
+"res://objects/": "red",
+"res://scenes/": "pink"
 }
 
 [global_group]
@@ -111,6 +112,6 @@ enter={
 
 [rendering]
 
-renderer/rendering_method="gl_compatibility"
+renderer/rendering_method="mobile"
 renderer/rendering_method.mobile="gl_compatibility"
 textures/vram_compression/import_etc2_astc=true

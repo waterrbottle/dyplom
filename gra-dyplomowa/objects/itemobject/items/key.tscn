@@ -3,6 +3,10 @@
 [ext_resource type="Script" uid="uid://db433lrwpw2d8" path="res://objects/itemobject/items/key.gd" id="1_mfq4i"]
 [ext_resource type="PackedScene" uid="uid://bymlpmrkcdjab" path="res://objects/itemobject/itemmaster.tscn" id="2_j8qd6"]
 
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_b1cdh"]
+cull_mode = 2
+polygon = PackedVector2Array(-26, -10, 26, -10, 26, 10, -26, 10)
+
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_mfq4i"]
 bounce = 0.24
 
@@ -50,6 +54,9 @@ offset_bottom = 40.0
 color = Color(1, 0.8333334, 0, 1)
 metadata/_edit_use_anchors_ = true
 
+[node name="LightOccluder2D" type="LightOccluder2D" parent="display" unique_id=175470514]
+occluder = SubResource("OccluderPolygon2D_b1cdh")
+
 [node name="object" type="RigidBody2D" parent="." unique_id=182561686]
 collision_layer = 128
 collision_mask = 151
@@ -59,6 +66,9 @@ gravity_scale = 1.467
 can_sleep = false
 contact_monitor = true
 max_contacts_reported = 5
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="object" unique_id=668358282]
+occluder = SubResource("OccluderPolygon2D_b1cdh")
 
 [node name="Node2D" type="Node2D" parent="object" unique_id=1518928900]
 position = Vector2(-26, -10)

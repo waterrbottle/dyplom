@@ -214,9 +214,9 @@ mouse_filter = 2
 layout_mode = 1
 scene = "res://scenes/apps/tutorial/tutorial.tscn"
 
-[node name="Control2" parent="Windows" unique_id=655243662 instance=ExtResource("6_x660l")]
+[node name="Application" parent="Windows" unique_id=1505417468 instance=ExtResource("6_x660l")]
 layout_mode = 1
-scene = "uid://x62vhatf3jln"
+scene = "uid://wqxjksxwvt0x"
 
 [node name="objects" type="Node2D" parent="." unique_id=651193975]
 

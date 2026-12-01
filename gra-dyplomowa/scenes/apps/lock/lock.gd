@@ -25,5 +25,7 @@ func _process(delta: float) -> void:
 
 func _on_line_edit_text_submitted(new_text: String) -> void:
 	if new_text == password:
-		
-		Global.addwindow({"scene": tscn, "name": name,"data": tscndata,"loc": null})
+		Global.closewindow("node", get_parent().get_parent().get_parent())
+		Global.addwindow({"scene": tscn, "name": "","data": tscndata,"loc": null})
+	else:
+		Global.addwindow({"scene": "uid://8ogs475b2e7p", "name": "lockPopup","data": {"text": "invalid password", "image": "uid://dxqyc7ai7rhfk", "bug": false},"loc": null})

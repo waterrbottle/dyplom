@@ -16,7 +16,7 @@ func load_item():
 		return
 	var i = loadscn.instantiate()
 
-	
+	i.get_node("Itemmaster").display = true
 	$item.call_deferred("add_child", i)
 	
 	

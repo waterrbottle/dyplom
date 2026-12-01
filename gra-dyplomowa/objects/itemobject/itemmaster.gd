@@ -1,5 +1,5 @@
 extends Node
-@export var display = true
+@export var display = false
 @export var holdstate : Node
 @export var itemstate : RigidBody2D
 @export var parent : Node

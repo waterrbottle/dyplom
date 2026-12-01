@@ -1,5 +1,5 @@
 extends Node2D
-var display = true
+
 var active = true
 var used = false
 @export var objectid = "key"
