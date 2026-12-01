@@ -9,8 +9,9 @@
 [ext_resource type="PackedScene" uid="uid://c2nfsrwguk86f" path="res://objects/movingplatform/movingplatform.tscn" id="7_phx4i"]
 [ext_resource type="PackedScene" uid="uid://dpox42dqsw7fu" path="res://objects/enemies/dvd/dvd.tscn" id="8_tb3y1"]
 [ext_resource type="Script" uid="uid://powq1usgpexu" path="res://objects/enemies/EntityResources/BasicEnemy.gd" id="9_wauiq"]
+[ext_resource type="PackedScene" uid="uid://uq8a5lb2xq4o" path="res://objects/itemobject/items/key.tscn" id="10_wauiq"]
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_tb3y1"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_gjovq"]
 viewport_path = NodePath("SubViewport")
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ow0dq"]
@@ -102,7 +103,7 @@ advance_expression = "floordash == 0 or is_on_floor()"
 advance_mode = 2
 advance_expression = "sneak and is_on_floor()"
 
-[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_wauiq"]
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_1nmap"]
 resource_local_to_scene = true
 states/BlendSpace1D/node = SubResource("AnimationNodeBlendSpace1D_xgwla")
 states/BlendSpace1D/position = Vector2(506.1572, -38.682613)
@@ -176,19 +177,19 @@ physics_layer_0/collision_mask = 3
 sources/1 = SubResource("TileSetAtlasSource_1nmap")
 sources/0 = SubResource("TileSetAtlasSource_gjovq")
 
-[sub_resource type="Resource" id="Resource_gjovq"]
-resource_local_to_scene = true
-script = ExtResource("9_wauiq")
-max_health = 5
-metadata/_custom_type_script = "uid://powq1usgpexu"
-
-[sub_resource type="Resource" id="Resource_1nmap"]
-resource_local_to_scene = true
-script = ExtResource("9_wauiq")
-max_health = 5
-metadata/_custom_type_script = "uid://powq1usgpexu"
-
 [sub_resource type="Resource" id="Resource_e4b6b"]
+resource_local_to_scene = true
+script = ExtResource("9_wauiq")
+max_health = 5
+metadata/_custom_type_script = "uid://powq1usgpexu"
+
+[sub_resource type="Resource" id="Resource_21eqh"]
+resource_local_to_scene = true
+script = ExtResource("9_wauiq")
+max_health = 5
+metadata/_custom_type_script = "uid://powq1usgpexu"
+
+[sub_resource type="Resource" id="Resource_fcwvs"]
 resource_local_to_scene = true
 script = ExtResource("9_wauiq")
 max_health = 5
@@ -201,6 +202,7 @@ scenesize = Vector2(600, 500)
 windowname = "level 1"
 
 [node name="Player" parent="." unique_id=1401127334 instance=ExtResource("2_pk33o")]
+position = Vector2(-2241, -58)
 
 [node name="right arm" parent="Player/SubViewport/Node3D" parent_id_path=PackedInt32Array(1401127334, 1438825571) index="1" unique_id=1786653235]
 transform = Transform3D(0.9999997, 0, 0, 0, 0.9999997, 0, 0, 0, 1, 0, 0, 0)
@@ -208,13 +210,13 @@ transform = Transform3D(0.9999997, 0, 0, 0, 0.9999997, 0, 0, 0, 1, 0, 0, 0)
 [node name="left leg" parent="Player/SubViewport/Node3D" parent_id_path=PackedInt32Array(1401127334, 1438825571) index="2" unique_id=528099174]
 transform = Transform3D(0.9895803, 0.1439759, 0, -0.1439759, 0.9895803, 0, 0, 0, 1, 0, 0, 0)
 
-[node name="TextureRect" parent="Player" index="2" unique_id=1031087902]
-texture = SubResource("ViewportTexture_tb3y1")
+[node name="TextureRect" parent="Player" index="3" unique_id=1031087902]
+texture = SubResource("ViewportTexture_gjovq")
 
-[node name="AnimationTree" parent="Player" index="3" unique_id=938827342]
-tree_root = SubResource("AnimationNodeStateMachine_wauiq")
+[node name="AnimationTree" parent="Player" index="4" unique_id=938827342]
+tree_root = SubResource("AnimationNodeStateMachine_1nmap")
 
-[node name="Camera2D" parent="Player" index="4" unique_id=1236330716]
+[node name="Camera2D" parent="Player" index="5" unique_id=1236330716]
 zoom = Vector2(0.75, 0.75)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1413747567]
@@ -236,15 +238,6 @@ offset_top = 384.0
 offset_right = 608.0
 offset_bottom = 480.0
 
-[node name="Label" type="Label" parent="." unique_id=1365549411]
-offset_left = -2314.0
-offset_top = -85.0
-offset_right = -2235.0
-offset_bottom = -36.0
-text = "KLUCZ DO
-LVL 1.1"
-horizontal_alignment = 1
-
 [node name="Movingplatform" parent="." unique_id=231484033 instance=ExtResource("7_phx4i")]
 position = Vector2(-791, -554)
 
@@ -256,15 +249,18 @@ position = Vector2(-796, -792)
 
 [node name="Dvd" parent="." unique_id=68257720 instance=ExtResource("8_tb3y1")]
 position = Vector2(-1700, 248)
-EnemyStats = SubResource("Resource_gjovq")
+EnemyStats = SubResource("Resource_e4b6b")
 
 [node name="Dvd2" parent="." unique_id=940637562 instance=ExtResource("8_tb3y1")]
 position = Vector2(-1617, 4)
-EnemyStats = SubResource("Resource_1nmap")
+EnemyStats = SubResource("Resource_21eqh")
 
 [node name="Dvd3" parent="." unique_id=408220659 instance=ExtResource("8_tb3y1")]
 position = Vector2(-2169, 120)
-EnemyStats = SubResource("Resource_e4b6b")
+EnemyStats = SubResource("Resource_fcwvs")
+
+[node name="Key" parent="." unique_id=1505406799 instance=ExtResource("10_wauiq")]
+position = Vector2(-2303, -48)
 
 [editable path="Player"]
 [editable path="Player/Itemhold"]
