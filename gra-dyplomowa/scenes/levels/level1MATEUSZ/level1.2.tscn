@@ -10,8 +10,10 @@
 [ext_resource type="PackedScene" uid="uid://dpox42dqsw7fu" path="res://objects/enemies/dvd/dvd.tscn" id="8_tb3y1"]
 [ext_resource type="Script" uid="uid://powq1usgpexu" path="res://objects/enemies/EntityResources/BasicEnemy.gd" id="9_wauiq"]
 [ext_resource type="PackedScene" uid="uid://uq8a5lb2xq4o" path="res://objects/itemobject/items/key.tscn" id="10_wauiq"]
+[ext_resource type="PackedScene" uid="uid://cydwpoipuoe8x" path="res://objects/TheWindowSystem/windowUI.tscn" id="11_gjovq"]
+[ext_resource type="PackedScene" uid="uid://dur28hglfeema" path="res://objects/technical/marker/markerobj.tscn" id="12_1nmap"]
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_gjovq"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_1nmap"]
 viewport_path = NodePath("SubViewport")
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ow0dq"]
@@ -103,7 +105,7 @@ advance_expression = "floordash == 0 or is_on_floor()"
 advance_mode = 2
 advance_expression = "sneak and is_on_floor()"
 
-[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_1nmap"]
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_e4b6b"]
 resource_local_to_scene = true
 states/BlendSpace1D/node = SubResource("AnimationNodeBlendSpace1D_xgwla")
 states/BlendSpace1D/position = Vector2(506.1572, -38.682613)
@@ -177,19 +179,272 @@ physics_layer_0/collision_mask = 3
 sources/1 = SubResource("TileSetAtlasSource_1nmap")
 sources/0 = SubResource("TileSetAtlasSource_gjovq")
 
-[sub_resource type="Resource" id="Resource_e4b6b"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e4b6b"]
+resource_local_to_scene = true
+size = Vector2(84, 28)
+
+[sub_resource type="Gradient" id="Gradient_6jbel"]
+offsets = PackedFloat32Array(0.010771993, 1)
+colors = PackedColorArray(0.099999905, 0, 1, 1, 0.4, 0, 0.3533333, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_bp5kr"]
+gradient = SubResource("Gradient_6jbel")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_21eqh"]
+resource_local_to_scene = true
+lifetime_randomness = 1.0
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(86.13, 0, 0)
+emission_shape_scale = Vector3(85.9, 1, 1)
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+spread = 180.0
+gravity = Vector3(0, -40, 0)
+scale_min = 0.5
+color_initial_ramp = SubResource("GradientTexture1D_bp5kr")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_fcwvs"]
+resource_local_to_scene = true
+lifetime_randomness = 1.0
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(86.13, 0, 0)
+emission_shape_scale = Vector3(85.9, 1, 1)
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+spread = 180.0
+gravity = Vector3(0, 10, 0)
+scale_min = 0.099999994
+scale_max = 0.29999998
+color_initial_ramp = SubResource("GradientTexture1D_bp5kr")
+
+[sub_resource type="Animation" id="Animation_n7505"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:size:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:size:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1048, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(455, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../Movingplatform2:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-1041, -544)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath(".:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-1040, -700)]
+}
+
+[sub_resource type="Animation" id="Animation_gjovq"]
+resource_name = "movingplatform2"
+
+[sub_resource type="Animation" id="Animation_21eqh"]
+resource_name = "mp1"
+length = 6.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../Movingplatform2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-1041, -544), Vector2(-650, -544), Vector2(-1041, -544)]
+}
+
+[sub_resource type="Animation" id="Animation_fcwvs"]
+resource_name = "mp2"
+length = 6.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-650, -700), Vector2(-1040, -700), Vector2(-650, -700)]
+}
+
+[sub_resource type="Animation" id="Animation_ukdj2"]
+resource_name = "windowmovement"
+length = 5.819999999999999
+loop_mode = 1
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:size:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:size:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:position:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 2, 2),
+"points": PackedFloat32Array(1048, -0.25, 0, 0.25, 0, 830, -0.16666667, 36.333336, 0, 0, 729, -0.15166667, 16.833334, 0, 0, 447, -0.17833334, 47, 0, 0, 266, -0.15666668, 30.166668, 0, 0, 1048, -0.3166667, -130.33333, 0, 0),
+"times": PackedFloat32Array(0, 1, 1.91, 2.98, 3.92, 5.82)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:position:y")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 2, 2),
+"points": PackedFloat32Array(455, -0.25, 0, 0.25, 0, 266, -0.16666667, 31.5, 0, 0, 521, -0.15166667, -42.500004, 0, 0, 200, -0.17833334, 53.500004, 0, 0, 395, -0.15666668, -32.5, 0, 0, 457, -0.3166667, -10.333333, 0, 0),
+"times": PackedFloat32Array(0, 1, 1.91, 2.98, 3.92, 5.82)
+}
+
+[sub_resource type="Animation" id="Animation_e4wi0"]
+resource_name = "windowmovement2"
+length = 10.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2, 4, 6, 8, 10),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-891, -673), Vector2(-570, -783), Vector2(-1120, -1003), Vector2(-1416, -777), Vector2(-1108, -1106), Vector2(-891, -673)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ve1ro"]
+_data = {
+&"RESET": SubResource("Animation_n7505"),
+&"movingplatform2": SubResource("Animation_gjovq"),
+&"mp1": SubResource("Animation_21eqh"),
+&"mp2": SubResource("Animation_fcwvs"),
+&"windowmovement": SubResource("Animation_ukdj2"),
+&"windowmovement2": SubResource("Animation_e4wi0")
+}
+
+[sub_resource type="Animation" id="Animation_rmhqv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Movingplatform2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-650, -530)]
+}
+
+[sub_resource type="Animation" id="Animation_1mbfy"]
+resource_name = "movingplatform"
+length = 6.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Movingplatform2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-1040, -530), Vector2(-650, -530), Vector2(-1040, -530)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ihcn4"]
+_data = {
+&"RESET": SubResource("Animation_rmhqv"),
+&"movingplatform": SubResource("Animation_1mbfy")
+}
+
+[sub_resource type="Resource" id="Resource_yr4jf"]
 resource_local_to_scene = true
 script = ExtResource("9_wauiq")
 max_health = 5
 metadata/_custom_type_script = "uid://powq1usgpexu"
 
-[sub_resource type="Resource" id="Resource_21eqh"]
-resource_local_to_scene = true
-script = ExtResource("9_wauiq")
-max_health = 5
-metadata/_custom_type_script = "uid://powq1usgpexu"
-
-[sub_resource type="Resource" id="Resource_fcwvs"]
+[sub_resource type="Resource" id="Resource_inxl6"]
 resource_local_to_scene = true
 script = ExtResource("9_wauiq")
 max_health = 5
@@ -202,7 +457,7 @@ scenesize = Vector2(600, 500)
 windowname = "level 1"
 
 [node name="Player" parent="." unique_id=1401127334 instance=ExtResource("2_pk33o")]
-position = Vector2(-2241, -58)
+position = Vector2(2, -3)
 
 [node name="right arm" parent="Player/SubViewport/Node3D" parent_id_path=PackedInt32Array(1401127334, 1438825571) index="1" unique_id=1786653235]
 transform = Transform3D(0.9999997, 0, 0, 0, 0.9999997, 0, 0, 0, 1, 0, 0, 0)
@@ -211,10 +466,10 @@ transform = Transform3D(0.9999997, 0, 0, 0, 0.9999997, 0, 0, 0, 1, 0, 0, 0)
 transform = Transform3D(0.9895803, 0.1439759, 0, -0.1439759, 0.9895803, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="TextureRect" parent="Player" index="3" unique_id=1031087902]
-texture = SubResource("ViewportTexture_gjovq")
+texture = SubResource("ViewportTexture_1nmap")
 
 [node name="AnimationTree" parent="Player" index="4" unique_id=938827342]
-tree_root = SubResource("AnimationNodeStateMachine_1nmap")
+tree_root = SubResource("AnimationNodeStateMachine_e4b6b")
 
 [node name="Camera2D" parent="Player" index="5" unique_id=1236330716]
 zoom = Vector2(0.75, 0.75)
@@ -233,34 +488,69 @@ offset_bottom = -96.0
 strength = Vector2(0, -1000)
 
 [node name="Corruptionsqr" parent="." unique_id=959051083 instance=ExtResource("6_of6r7")]
-offset_left = -512.0
+offset_left = -508.0
 offset_top = 384.0
-offset_right = 608.0
+offset_right = 612.0
 offset_bottom = 480.0
 
+[node name="CollisionShape2D" parent="Corruptionsqr/Area2D" parent_id_path=PackedInt32Array(959051083, 1449566425) index="0" unique_id=1009754983]
+shape = SubResource("RectangleShape2D_e4b6b")
+
+[node name="GPUParticles2D4" parent="Corruptionsqr" index="1" unique_id=1334452865]
+process_material = SubResource("ParticleProcessMaterial_21eqh")
+
+[node name="GPUParticles2D3" parent="Corruptionsqr" index="2" unique_id=1455069766]
+process_material = SubResource("ParticleProcessMaterial_fcwvs")
+
+[node name="Damagerbasic" parent="Corruptionsqr/extentions/damagers" parent_id_path=PackedInt32Array(959051083, 2081868638) index="0" unique_id=1209103094 node_paths=PackedStringArray("teleportMarker")]
+teleportAfterDamage = true
+teleportMarker = NodePath("../../../../Markerobj")
+
 [node name="Movingplatform" parent="." unique_id=231484033 instance=ExtResource("7_phx4i")]
-position = Vector2(-791, -554)
+position = Vector2(-1040, -700)
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="Movingplatform" unique_id=1289626914]
+libraries/ = SubResource("AnimationLibrary_ve1ro")
+autoplay = &"mp2"
 
 [node name="Movingplatform2" parent="." unique_id=462816095 instance=ExtResource("7_phx4i")]
-position = Vector2(-920, -668)
+position = Vector2(-1041, -544)
 
-[node name="Movingplatform3" parent="." unique_id=2128953467 instance=ExtResource("7_phx4i")]
-position = Vector2(-796, -792)
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="Movingplatform2" unique_id=898143379]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_ihcn4")
+autoplay = &"movingplatform"
 
 [node name="Dvd" parent="." unique_id=68257720 instance=ExtResource("8_tb3y1")]
 position = Vector2(-1700, 248)
-EnemyStats = SubResource("Resource_e4b6b")
-
-[node name="Dvd2" parent="." unique_id=940637562 instance=ExtResource("8_tb3y1")]
-position = Vector2(-1617, 4)
-EnemyStats = SubResource("Resource_21eqh")
+EnemyStats = SubResource("Resource_yr4jf")
 
 [node name="Dvd3" parent="." unique_id=408220659 instance=ExtResource("8_tb3y1")]
 position = Vector2(-2169, 120)
-EnemyStats = SubResource("Resource_fcwvs")
+EnemyStats = SubResource("Resource_inxl6")
 
 [node name="Key" parent="." unique_id=1505406799 instance=ExtResource("10_wauiq")]
 position = Vector2(-2303, -48)
 
+[node name="Control" parent="." unique_id=602759468 instance=ExtResource("11_gjovq")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = -1040.0
+offset_top = -700.0
+offset_right = -1040.0
+offset_bottom = -700.0
+grow_horizontal = 1
+grow_vertical = 1
+scene = "uid://8ogs475b2e7p"
+corrupted = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Control" unique_id=535007257]
+libraries/ = SubResource("AnimationLibrary_ve1ro")
+autoplay = &"windowmovement2"
+
+[node name="Markerobj" parent="." unique_id=793538584 instance=ExtResource("12_1nmap")]
+
 [editable path="Player"]
 [editable path="Player/Itemhold"]
+[editable path="Corruptionsqr"]

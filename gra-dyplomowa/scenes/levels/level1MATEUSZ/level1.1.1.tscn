@@ -222,13 +222,6 @@ offset_bottom = -302.0
 position = Vector2(976, 7)
 EnemyStats = SubResource("Resource_km3s8")
 
-[node name="Label" type="Label" parent="." unique_id=137931636]
-offset_left = 1290.0
-offset_top = -4.0
-offset_right = 1358.0
-offset_bottom = 19.0
-text = "LVL 1.1.2"
-
 [node name="ColorRect2" type="ColorRect" parent="." unique_id=1957064296]
 offset_left = -1067.0
 offset_top = -280.0
@@ -337,6 +330,11 @@ iconoverride = "bombiasz"
 stream = ExtResource("8_krft1")
 volume_db = 4.223
 autoplay = true
+
+[node name="Pickablefile (1-1-2)" parent="." unique_id=1614151915 instance=ExtResource("7_ndko2")]
+position = Vector2(1328, 6)
+fileopenpath = "res://MyComputer/Desktop/LVL_1_DESIGNED/1.1/"
+filesunlocked = "1.1.2.txt"
 
 [editable path="Player"]
 [editable path="Player/Itemhold"]
