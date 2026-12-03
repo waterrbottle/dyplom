@@ -102,7 +102,7 @@ func _process(delta: float) -> void:
 				else:
 					Global.bug("Looks like itemmaster isnt attched to the item. Attach it first.")
 				
-		print(%fistobject.active)
+
 
 		if canfight == true:
 				

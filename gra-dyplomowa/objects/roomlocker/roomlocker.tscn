@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bry6nt8v8iewg"]
+
+[ext_resource type="Script" uid="uid://bwn7g1eagppcp" path="res://objects/roomlocker/roomlocker.gd" id="1_li8pu"]
+
+[node name="Roomlocker" type="Node2D" unique_id=1105224995]
+script = ExtResource("1_li8pu")

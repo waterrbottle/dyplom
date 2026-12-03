@@ -1966,6 +1966,36 @@ position = Vector2(2241, 1312)
 [node name="Key" parent="." unique_id=1505406799 instance=ExtResource("35_6d4iq")]
 position = Vector2(2449, 1384)
 
+[node name="ColorRect" parent="Key/display/Node2D" parent_id_path=PackedInt32Array(1505406799, 638667240) index="0" unique_id=925780125]
+color = Color(0.36204287, 0.99999994, 0.3569273, 1)
+
+[node name="ColorRect2" parent="Key/display/Node2D" parent_id_path=PackedInt32Array(1505406799, 638667240) index="1" unique_id=1836031073]
+color = Color(0.36204287, 0.99999994, 0.3569273, 1)
+
+[node name="ColorRect3" parent="Key/display/Node2D" parent_id_path=PackedInt32Array(1505406799, 638667240) index="2" unique_id=1569046706]
+color = Color(0.36204287, 0.99999994, 0.3569273, 1)
+
+[node name="ColorRect4" parent="Key/display/Node2D" parent_id_path=PackedInt32Array(1505406799, 638667240) index="3" unique_id=2003957204]
+color = Color(0.36204287, 0.99999994, 0.3569273, 1)
+
+[node name="ColorRect" parent="Key/object/Node2D" parent_id_path=PackedInt32Array(1505406799, 1518928900) index="1" unique_id=32625110]
+color = Color(0, 1, 0.116666794, 1)
+
+[node name="ColorRect2" parent="Key/object/Node2D" parent_id_path=PackedInt32Array(1505406799, 1518928900) index="2" unique_id=561521687]
+color = Color(0, 1, 0.116666794, 1)
+
+[node name="ColorRect3" parent="Key/object/Node2D" parent_id_path=PackedInt32Array(1505406799, 1518928900) index="3" unique_id=959539295]
+color = Color(0, 1, 0.116666794, 1)
+
+[node name="ColorRect4" parent="Key/object/Node2D" parent_id_path=PackedInt32Array(1505406799, 1518928900) index="4" unique_id=1856337967]
+color = Color(0, 1, 0.116666794, 1)
+
+[node name="Itemmaster" parent="Key" index="2" unique_id=942265493]
+activateOnSpawn = true
+
+[node name="Key2" parent="." unique_id=1349484451 instance=ExtResource("35_6d4iq")]
+position = Vector2(2877, 1368)
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="area_entered" from="teleporters/Area2D" to="teleporters/Area2D" method="_on_area_entered"]
 
@@ -1984,3 +2014,4 @@ position = Vector2(2449, 1384)
 [editable path="corruptionclouds/Corruptioncloud6"]
 [editable path="Bombacz2"]
 [editable path="Bombacz3"]
+[editable path="Key"]

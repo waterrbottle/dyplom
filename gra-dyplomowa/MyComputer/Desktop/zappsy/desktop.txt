@@ -1,0 +1,7 @@
+app-redirect
+scene
+uid://bqmvvc2ih4t7r
+icon
+uid://x2orfjpua6j1
+name
+desktop

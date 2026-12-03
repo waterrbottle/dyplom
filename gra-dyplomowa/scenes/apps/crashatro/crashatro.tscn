@@ -11,6 +11,7 @@ script = ExtResource("1_xjyuu")
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=70442992]
 offset_right = 598.0
 offset_bottom = 389.0
+metadata/_edit_use_anchors_ = true
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/ColorRect" unique_id=447247150]
 layout_mode = 1
@@ -21,6 +22,7 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("2_xjyuu")
 expand_mode = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/ColorRect" unique_id=1384738745]
 layout_mode = 1
@@ -31,6 +33,7 @@ anchor_bottom = 1.0
 offset_top = -65.0
 grow_horizontal = 2
 grow_vertical = 0
+metadata/_edit_use_anchors_ = true
 
 [node name="Timer" type="Timer" parent="." unique_id=423182675]
 wait_time = 0.2

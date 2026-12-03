@@ -5,8 +5,10 @@
 [ext_resource type="FontFile" uid="uid://bh8by4nhlf6md" path="res://assets/Jersey_15/Jersey15-Regular.ttf" id="3_5n4j8"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b1cdh"]
+resource_local_to_scene = true
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_od5bc"]
+resource_local_to_scene = true
 material = SubResource("StandardMaterial3D_b1cdh")
 size = Vector2(2, 3.08)
 

@@ -216,7 +216,7 @@ scene = "res://scenes/apps/tutorial/tutorial.tscn"
 
 [node name="Application" parent="Windows" unique_id=1505417468 instance=ExtResource("6_x660l")]
 layout_mode = 1
-scene = "uid://wqxjksxwvt0x"
+scene = "uid://dfjk3r1lsd7i8"
 
 [node name="objects" type="Node2D" parent="." unique_id=651193975]
 

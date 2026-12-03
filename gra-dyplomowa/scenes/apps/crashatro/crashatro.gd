@@ -14,5 +14,7 @@ func _process(delta: float) -> void:
 func _on_timer_timeout() -> void:
 	if cards < 8:
 		var inst = cardscene.instantiate()
+		inst.number = randi_range(1,10)
+		inst.color = randi_range(0,3)
 		$CanvasLayer/ColorRect/HBoxContainer.add_child(inst)
 		cards += 1

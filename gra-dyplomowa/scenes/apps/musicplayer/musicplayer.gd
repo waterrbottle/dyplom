@@ -20,7 +20,9 @@ func _ready() -> void:
 	
 	spectrum=AudioServer.get_bus_effect_instance(0,0)
 	print(musicload)
+	
 	if musicload != "":
+		print(musicload)
 		if musicload.get_extension() == "mp3":
 			load_mp3_manually(musicload)
 		elif musicload.get_extension() == "wav":
