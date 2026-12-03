@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://dtmt0f0j4bgv8" path="res://objects/pickablefile/pickablefile.tscn" id="7_ndko2"]
 [ext_resource type="AudioStream" uid="uid://cnljmr6n2t1fq" path="res://assets/sounds/music/ilikeguitarCO.mp3" id="8_krft1"]
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_yhqr5"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_krft1"]
 viewport_path = NodePath("SubViewport")
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ow0dq"]
@@ -101,7 +101,7 @@ advance_expression = "floordash == 0 or is_on_floor()"
 advance_mode = 2
 advance_expression = "sneak and is_on_floor()"
 
-[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_km3s8"]
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_yhqr5"]
 resource_local_to_scene = true
 states/BlendSpace1D/node = SubResource("AnimationNodeBlendSpace1D_xgwla")
 states/BlendSpace1D/position = Vector2(506.1572, -38.682613)
@@ -175,7 +175,7 @@ physics_layer_0/collision_mask = 3
 sources/1 = SubResource("TileSetAtlasSource_s3h5r")
 sources/0 = SubResource("TileSetAtlasSource_b328d")
 
-[sub_resource type="Resource" id="Resource_17ngv"]
+[sub_resource type="Resource" id="Resource_km3s8"]
 resource_local_to_scene = true
 script = ExtResource("6_17ngv")
 max_health = 5
@@ -196,13 +196,13 @@ transform = Transform3D(0.9999996, 0, 0, 0, 0.9999996, 0, 0, 0, 1, 0, 0, 0)
 [node name="right leg" parent="Player/SubViewport/Node3D" parent_id_path=PackedInt32Array(1401127334, 1438825571) index="3" unique_id=1739319851]
 transform = Transform3D(0.99999964, 0, 0, 0, 0.99999964, 0, 0, 0, 1, 0, 0, 0)
 
-[node name="TextureRect" parent="Player" index="2" unique_id=1031087902]
-texture = SubResource("ViewportTexture_yhqr5")
+[node name="TextureRect" parent="Player" index="3" unique_id=1031087902]
+texture = SubResource("ViewportTexture_krft1")
 
-[node name="AnimationTree" parent="Player" index="3" unique_id=938827342]
-tree_root = SubResource("AnimationNodeStateMachine_km3s8")
+[node name="AnimationTree" parent="Player" index="4" unique_id=938827342]
+tree_root = SubResource("AnimationNodeStateMachine_yhqr5")
 
-[node name="Camera2D" parent="Player" index="4" unique_id=1236330716]
+[node name="Camera2D" parent="Player" index="5" unique_id=1236330716]
 zoom = Vector2(0.75, 0.75)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1406417030]
@@ -220,23 +220,7 @@ offset_bottom = -302.0
 
 [node name="Czarek" parent="." unique_id=1088395146 instance=ExtResource("5_km3s8")]
 position = Vector2(976, 7)
-EnemyStats = SubResource("Resource_17ngv")
-
-[node name="Label" type="Label" parent="." unique_id=137931636]
-offset_left = 1290.0
-offset_top = -4.0
-offset_right = 1358.0
-offset_bottom = 19.0
-text = "LVL 1.1.2"
-
-[node name="Label2" type="Label" parent="." unique_id=1530433930]
-offset_left = -1109.0
-offset_top = -447.0
-offset_right = -1001.0
-offset_bottom = -398.0
-text = "PLIK Z
-BOMBIARZEM"
-horizontal_alignment = 1
+EnemyStats = SubResource("Resource_km3s8")
 
 [node name="ColorRect2" type="ColorRect" parent="." unique_id=1957064296]
 offset_left = -1067.0
@@ -346,6 +330,11 @@ iconoverride = "bombiasz"
 stream = ExtResource("8_krft1")
 volume_db = 4.223
 autoplay = true
+
+[node name="Pickablefile (1-1-2)" parent="." unique_id=1614151915 instance=ExtResource("7_ndko2")]
+position = Vector2(1328, 6)
+fileopenpath = "res://MyComputer/Desktop/LVL_1_DESIGNED/1.1/"
+filesunlocked = "1.1.2.txt"
 
 [editable path="Player"]
 [editable path="Player/Itemhold"]
