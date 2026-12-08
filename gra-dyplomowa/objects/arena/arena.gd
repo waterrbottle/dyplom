@@ -4,6 +4,7 @@ var stages = []
 var spawn = 0
 var won = false
 var particle = load("uid://b05exeujms8ns")
+@export var wallnode: Node2D
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	for n in get_children():
@@ -19,7 +20,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	print(stage)
+
 	if get_child_count() > 0:
 		if get_child(0).get_child_count() == 0:
 			
@@ -37,6 +38,8 @@ func _process(delta: float) -> void:
 				if spawn == 0:
 					if won == false:
 						Global.addwindow({"scene": "uid://8ogs475b2e7p", "name": "arena", "data":{"text": "arena cleared!", "bug": false, "image": "uid://uklwutx6vvuy"}, "loc": null})
+						if wallnode != null:
+							wallnode.queue_free()
 					won = true
 					
 

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dtqjr3h5smpdy"]
+
+[ext_resource type="Script" uid="uid://bn4sccqi7yhd0" path="res://objects/arena/arena.gd" id="1_8ve0g"]
+
+[node name="Arena" type="Node2D" unique_id=870126087]
+script = ExtResource("1_8ve0g")

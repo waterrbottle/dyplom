@@ -13,7 +13,9 @@ extends Node
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+
 	chargebar.max_value = $dashtimer.wait_time
+	$dashtimer.start()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -23,11 +25,14 @@ func _physics_process(delta: float) -> void:
 	entity.velocity.x /= slipperiness
 
 func _process(delta: float) -> void:
+	
 	chargebar.value = chargebar.max_value - $dashtimer.time_left
 
 func _on_dashtimer_timeout() -> void:
+	print("ROROROROR")
 	if active == false:
 		return
+
 	if Global.playervars["position"].x < entity.global_position.x:
 		entity.velocity.x += -chargePower
 	else:
@@ -50,5 +55,5 @@ func _on_dashtimer_timeout() -> void:
 					entity.velocity.y = jumpPower
 				else:
 					entity.velocity.y = -jumpPower
-			
+
 	$dashtimer.start()
