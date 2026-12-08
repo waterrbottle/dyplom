@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://tkl88vheirls"]
+
+[ext_resource type="Texture2D" uid="uid://ce65cm4meiln3" path="res://assets/images/crashatro/perfect-green-grass-optimized.png" id="1_2hf8k"]
+[ext_resource type="Script" uid="uid://chp8v3wa8q3na" path="res://objects/3way/3_way.gd" id="1_uhwoi"]
+[ext_resource type="PackedScene" uid="uid://d1gv3i22pbqa2" path="res://scenes/apps/crashatro/card.tscn" id="2_uhwoi"]
+[ext_resource type="FontFile" uid="uid://bh8by4nhlf6md" path="res://assets/Jersey_15/Jersey15-Regular.ttf" id="3_rsatu"]
+[ext_resource type="PackedScene" uid="uid://b3fu3b6u6nyfu" path="res://objects/leveldata.tscn" id="5_dphkq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_b1cdh"]
+font = ExtResource("3_rsatu")
+font_size = 32
+
+[node name="3Way" type="Node2D" unique_id=1179458717]
+script = ExtResource("1_uhwoi")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=509734564]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1664396513]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_2hf8k")
+
+[node name="title" type="Label" parent="CanvasLayer" unique_id=1612441644]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -197.0
+offset_top = 20.0
+offset_right = 197.0
+offset_bottom = 180.0
+grow_horizontal = 2
+text = "to win a heart find the <3 card"
+label_settings = SubResource("LabelSettings_b1cdh")
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="cards" type="Control" parent="CanvasLayer" unique_id=11020938]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -79.0
+offset_top = -25.0
+offset_right = 79.0
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3, 3)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="card0" parent="CanvasLayer/cards" unique_id=651081920 instance=ExtResource("2_uhwoi")]
+layout_mode = 0
+
+[node name="card1" parent="CanvasLayer/cards" unique_id=116379165 instance=ExtResource("2_uhwoi")]
+layout_mode = 0
+offset_left = 54.0
+offset_right = 104.0
+
+[node name="card2" parent="CanvasLayer/cards" unique_id=869916723 instance=ExtResource("2_uhwoi")]
+layout_mode = 0
+offset_left = 108.0
+offset_right = 158.0
+
+[node name="Timer" type="Timer" parent="." unique_id=874107176]
+one_shot = true
+
+[node name="starttimer" type="Timer" parent="." unique_id=1788034852]
+one_shot = true
+
+[node name="turntimer" type="Timer" parent="." unique_id=158518903]
+wait_time = 0.5
+one_shot = true
+
+[node name="Leveldata" parent="." unique_id=485170918 instance=ExtResource("5_dphkq")]
+scenesize = Vector2(500, 400)
+windowname = "WHERE is my BADŻONGO"
+type = "minigame"
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="starttimer" to="." method="_on_starttimer_timeout"]
+[connection signal="timeout" from="turntimer" to="." method="_on_turntimer_timeout"]

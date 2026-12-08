@@ -1,0 +1,297 @@
+[gd_scene format=3 uid="uid://cdm0oa0uyhms4"]
+
+[ext_resource type="Theme" uid="uid://cgmct2d0jwq0v" path="res://resources/themes/computertheme.tres" id="1_rx2f7"]
+[ext_resource type="Texture2D" uid="uid://b5jo2ayyf14op" path="res://assets/images/ui/windows/inverted.png" id="2_t8ds4"]
+[ext_resource type="FontFile" uid="uid://bh8by4nhlf6md" path="res://assets/Jersey_15/Jersey15-Regular.ttf" id="3_c0llb"]
+[ext_resource type="PackedScene" uid="uid://c4ur3tbgxukjd" path="res://objects/TheWindowSystem/windowFileManager/FileIcon/fileicon.tscn" id="3_uqcga"]
+[ext_resource type="Shader" uid="uid://ifnp3h80bavv" path="res://resources/shaders/corrupted.gdshader" id="4_ui8ll"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_muynp"]
+texture = ExtResource("2_t8ds4")
+texture_margin_left = 8.0
+texture_margin_top = 8.0
+texture_margin_right = 8.0
+texture_margin_bottom = 8.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_b1cdh"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_lukwm"]
+resource_local_to_scene = true
+shader = ExtResource("4_ui8ll")
+shader_parameter/alpha = 1.0
+shader_parameter/glitch_chance = 0.0
+shader_parameter/glitch_speed = 7.0
+shader_parameter/slice_density = 13.0
+shader_parameter/slice_strength = -1.7
+shader_parameter/shake_strength = 0.075
+shader_parameter/chroma_offset = 0.061
+shader_parameter/noise_strength = -0.66
+shader_parameter/color_flash_strength = 1.885
+shader_parameter/scanline_strength = 3.475
+shader_parameter/local_warp_strength = 4.7
+shader_parameter/flip_chance = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_c0llb"]
+resource_local_to_scene = true
+shader = ExtResource("4_ui8ll")
+shader_parameter/alpha = 1.0
+shader_parameter/glitch_chance = 0.0
+shader_parameter/glitch_speed = 7.0
+shader_parameter/slice_density = 13.0
+shader_parameter/slice_strength = -1.7
+shader_parameter/shake_strength = 0.075
+shader_parameter/chroma_offset = 0.061
+shader_parameter/noise_strength = -0.66
+shader_parameter/color_flash_strength = 1.885
+shader_parameter/scanline_strength = 3.475
+shader_parameter/local_warp_strength = 4.7
+shader_parameter/flip_chance = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_uqcga"]
+resource_local_to_scene = true
+shader = ExtResource("4_ui8ll")
+shader_parameter/alpha = 1.0
+shader_parameter/glitch_chance = 0.0
+shader_parameter/glitch_speed = 7.0
+shader_parameter/slice_density = 13.0
+shader_parameter/slice_strength = -1.7
+shader_parameter/shake_strength = 0.075
+shader_parameter/chroma_offset = 0.061
+shader_parameter/noise_strength = -0.66
+shader_parameter/color_flash_strength = 1.885
+shader_parameter/scanline_strength = 3.475
+shader_parameter/local_warp_strength = 4.7
+shader_parameter/flip_chance = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ui8ll"]
+resource_local_to_scene = true
+shader = ExtResource("4_ui8ll")
+shader_parameter/alpha = 1.0
+shader_parameter/glitch_chance = 0.0
+shader_parameter/glitch_speed = 7.0
+shader_parameter/slice_density = 13.0
+shader_parameter/slice_strength = -1.7
+shader_parameter/shake_strength = 0.075
+shader_parameter/chroma_offset = 0.061
+shader_parameter/noise_strength = -0.66
+shader_parameter/color_flash_strength = 1.885
+shader_parameter/scanline_strength = 3.475
+shader_parameter/local_warp_strength = 4.7
+shader_parameter/flip_chance = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kh4p1"]
+resource_local_to_scene = true
+shader = ExtResource("4_ui8ll")
+shader_parameter/alpha = 1.0
+shader_parameter/glitch_chance = 0.0
+shader_parameter/glitch_speed = 7.0
+shader_parameter/slice_density = 13.0
+shader_parameter/slice_strength = -1.7
+shader_parameter/shake_strength = 0.075
+shader_parameter/chroma_offset = 0.061
+shader_parameter/noise_strength = -0.66
+shader_parameter/color_flash_strength = 1.885
+shader_parameter/scanline_strength = 3.475
+shader_parameter/local_warp_strength = 4.7
+shader_parameter/flip_chance = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_61u1m"]
+resource_local_to_scene = true
+shader = ExtResource("4_ui8ll")
+shader_parameter/alpha = 1.0
+shader_parameter/glitch_chance = 0.0
+shader_parameter/glitch_speed = 7.0
+shader_parameter/slice_density = 13.0
+shader_parameter/slice_strength = -1.7
+shader_parameter/shake_strength = 0.075
+shader_parameter/chroma_offset = 0.061
+shader_parameter/noise_strength = -0.66
+shader_parameter/color_flash_strength = 1.885
+shader_parameter/scanline_strength = 3.475
+shader_parameter/local_warp_strength = 4.7
+shader_parameter/flip_chance = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_i2sgn"]
+resource_local_to_scene = true
+shader = ExtResource("4_ui8ll")
+shader_parameter/alpha = 1.0
+shader_parameter/glitch_chance = 0.0
+shader_parameter/glitch_speed = 7.0
+shader_parameter/slice_density = 13.0
+shader_parameter/slice_strength = -1.7
+shader_parameter/shake_strength = 0.075
+shader_parameter/chroma_offset = 0.061
+shader_parameter/noise_strength = -0.66
+shader_parameter/color_flash_strength = 1.885
+shader_parameter/scanline_strength = 3.475
+shader_parameter/local_warp_strength = 4.7
+shader_parameter/flip_chance = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jbl1t"]
+resource_local_to_scene = true
+shader = ExtResource("4_ui8ll")
+shader_parameter/alpha = 1.0
+shader_parameter/glitch_chance = 0.0
+shader_parameter/glitch_speed = 7.0
+shader_parameter/slice_density = 13.0
+shader_parameter/slice_strength = -1.7
+shader_parameter/shake_strength = 0.075
+shader_parameter/chroma_offset = 0.061
+shader_parameter/noise_strength = -0.66
+shader_parameter/color_flash_strength = 1.885
+shader_parameter/scanline_strength = 3.475
+shader_parameter/local_warp_strength = 4.7
+shader_parameter/flip_chance = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_0qrdr"]
+resource_local_to_scene = true
+shader = ExtResource("4_ui8ll")
+shader_parameter/alpha = 1.0
+shader_parameter/glitch_chance = 0.0
+shader_parameter/glitch_speed = 7.0
+shader_parameter/slice_density = 13.0
+shader_parameter/slice_strength = -1.7
+shader_parameter/shake_strength = 0.075
+shader_parameter/chroma_offset = 0.061
+shader_parameter/noise_strength = -0.66
+shader_parameter/color_flash_strength = 1.885
+shader_parameter/scanline_strength = 3.475
+shader_parameter/local_warp_strength = 4.7
+shader_parameter/flip_chance = 0.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_b1cdh"]
+font = ExtResource("3_c0llb")
+font_color = Color(0, 0, 0, 1)
+
+[node name="Settings" type="Node2D" unique_id=728045802]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=582832453]
+
+[node name="ColorRect" type="Panel" parent="CanvasLayer" unique_id=91499585]
+texture_filter = 1
+offset_right = 400.0
+offset_bottom = 400.0
+theme = ExtResource("1_rx2f7")
+
+[node name="Panel" type="Panel" parent="CanvasLayer/ColorRect" unique_id=713265533]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = 32.0
+offset_right = -12.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_muynp")
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/ColorRect/Panel" unique_id=1305902762]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -4.2485657
+offset_bottom = -4.7074585
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GridContainer" type="GridContainer" parent="CanvasLayer/ColorRect/Panel/ColorRect" unique_id=1642272173]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+columns = 5
+
+[node name="Fileicon" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer" unique_id=793028924 instance=ExtResource("3_uqcga")]
+layout_mode = 2
+
+[node name="AnimatedSprite2D" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon" index="0" unique_id=526728863]
+animation = &"unknown"
+
+[node name="Label" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon" index="1" unique_id=1406202973]
+modulate = Color(0, 0, 0, 1)
+material = SubResource("ShaderMaterial_b1cdh")
+text = "sound"
+
+[node name="TextureRect" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon" index="3" unique_id=1408260324]
+material = SubResource("ShaderMaterial_lukwm")
+
+[node name="Fileicon2" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer" unique_id=1371659696 instance=ExtResource("3_uqcga")]
+layout_mode = 2
+
+[node name="AnimatedSprite2D" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon2" index="0" unique_id=526728863]
+material = SubResource("ShaderMaterial_c0llb")
+animation = &"unknown"
+
+[node name="Label" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon2" index="1" unique_id=1406202973]
+modulate = Color(0, 0, 0, 1)
+material = SubResource("ShaderMaterial_b1cdh")
+text = "date &
+time"
+
+[node name="TextureRect" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon2" index="3" unique_id=1408260324]
+material = SubResource("ShaderMaterial_uqcga")
+
+[node name="Fileicon3" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer" unique_id=1737688226 instance=ExtResource("3_uqcga")]
+layout_mode = 2
+
+[node name="AnimatedSprite2D" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon3" index="0" unique_id=526728863]
+material = SubResource("ShaderMaterial_ui8ll")
+animation = &"unknown"
+
+[node name="Label" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon3" index="1" unique_id=1406202973]
+modulate = Color(0, 0, 0, 1)
+material = SubResource("ShaderMaterial_b1cdh")
+text = "personalization"
+
+[node name="TextureRect" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon3" index="3" unique_id=1408260324]
+material = SubResource("ShaderMaterial_kh4p1")
+
+[node name="Fileicon4" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer" unique_id=1944446283 instance=ExtResource("3_uqcga")]
+layout_mode = 2
+
+[node name="AnimatedSprite2D" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon4" index="0" unique_id=526728863]
+material = SubResource("ShaderMaterial_61u1m")
+animation = &"unknown"
+
+[node name="Label" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon4" index="1" unique_id=1406202973]
+modulate = Color(0, 0, 0, 1)
+material = SubResource("ShaderMaterial_b1cdh")
+text = "mapping"
+
+[node name="TextureRect" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon4" index="3" unique_id=1408260324]
+material = SubResource("ShaderMaterial_i2sgn")
+
+[node name="Fileicon5" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer" unique_id=1146958498 instance=ExtResource("3_uqcga")]
+layout_mode = 2
+
+[node name="AnimatedSprite2D" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon5" index="0" unique_id=526728863]
+material = SubResource("ShaderMaterial_jbl1t")
+animation = &"unknown"
+
+[node name="Label" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon5" index="1" unique_id=1406202973]
+modulate = Color(0, 0, 0, 1)
+material = SubResource("ShaderMaterial_b1cdh")
+text = "manage
+save"
+
+[node name="TextureRect" parent="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon5" index="3" unique_id=1408260324]
+material = SubResource("ShaderMaterial_0qrdr")
+
+[node name="Label" type="Label" parent="CanvasLayer/ColorRect" unique_id=1352254164]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 6.0
+offset_right = 120.0
+offset_bottom = 29.0
+text = "control panel version 1"
+label_settings = SubResource("LabelSettings_b1cdh")
+vertical_alignment = 1
+
+[editable path="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon"]
+[editable path="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon2"]
+[editable path="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon3"]
+[editable path="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon4"]
+[editable path="CanvasLayer/ColorRect/Panel/ColorRect/GridContainer/Fileicon5"]

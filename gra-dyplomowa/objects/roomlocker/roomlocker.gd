@@ -10,4 +10,6 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if get_child_count() == 0:
-		wall.queue_free()
+		queue_free()
+		if wall != null:
+			wall.queue_free()

@@ -1978,18 +1978,6 @@ color = Color(0.36204287, 0.99999994, 0.3569273, 1)
 [node name="ColorRect4" parent="Key/display/Node2D" parent_id_path=PackedInt32Array(1505406799, 638667240) index="3" unique_id=2003957204]
 color = Color(0.36204287, 0.99999994, 0.3569273, 1)
 
-[node name="ColorRect" parent="Key/object/Node2D" parent_id_path=PackedInt32Array(1505406799, 1518928900) index="1" unique_id=32625110]
-color = Color(0, 1, 0.116666794, 1)
-
-[node name="ColorRect2" parent="Key/object/Node2D" parent_id_path=PackedInt32Array(1505406799, 1518928900) index="2" unique_id=561521687]
-color = Color(0, 1, 0.116666794, 1)
-
-[node name="ColorRect3" parent="Key/object/Node2D" parent_id_path=PackedInt32Array(1505406799, 1518928900) index="3" unique_id=959539295]
-color = Color(0, 1, 0.116666794, 1)
-
-[node name="ColorRect4" parent="Key/object/Node2D" parent_id_path=PackedInt32Array(1505406799, 1518928900) index="4" unique_id=1856337967]
-color = Color(0, 1, 0.116666794, 1)
-
 [node name="Itemmaster" parent="Key" index="2" unique_id=942265493]
 activateOnSpawn = true
 

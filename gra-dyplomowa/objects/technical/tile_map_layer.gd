@@ -4,7 +4,6 @@ extends TileMapLayer
 @export var max_light_depth: int = 6
 @export var min_brightness: float = 0.05
 
-# Optional tint dictionary populated externally by your color manager
 var cell_colors: Dictionary = {}
 var _tile_brightness: Dictionary = {}
 

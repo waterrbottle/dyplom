@@ -152,7 +152,7 @@ transform = Transform3D(1, 0, 3.821371e-15, -3.821371e-15, 4.371139e-08, 1, 0, -
 modulate = Color(0, 0, 0, 1)
 text = "2"
 font = ExtResource("3_5n4j8")
-font_size = 512
+font_size = 300
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="SubViewport2" unique_id=909612878]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 3.0008037, 0)
@@ -168,3 +168,12 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = SubResource("ViewportTexture_b1cdh")
 expand_mode = 1
+
+[node name="Button" type="Button" parent="." unique_id=1172927189]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true

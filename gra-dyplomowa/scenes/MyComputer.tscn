@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://d22elfinooomh" path="res://assets/images/ui/windows/bgpanel.png" id="2_7w4bu"]
 [ext_resource type="Texture2D" uid="uid://csutddenuu67l" path="res://assets/images/ui/tymon/Screenshot 2025-11-17 at 17.25.39.png" id="2_tlqso"]
 [ext_resource type="Theme" uid="uid://cgmct2d0jwq0v" path="res://resources/themes/computertheme.tres" id="2_vcjmw"]
+[ext_resource type="Texture2D" uid="uid://si1lsofg2s11" path="res://assets/images/randomshit/Screenshot 2026-12-03 at 21.13.56.png" id="4_dmm6e"]
 [ext_resource type="Script" uid="uid://dgxdx2v8ttdv" path="res://scenes/apps/fileManager/window_file_manager.gd" id="4_eoi4i"]
 [ext_resource type="PackedScene" uid="uid://boyf3rscl7gyh" path="res://objects/player/Player_working.tscn" id="4_x660l"]
 [ext_resource type="PackedScene" uid="uid://cydwpoipuoe8x" path="res://objects/TheWindowSystem/windowUI.tscn" id="6_x660l"]
@@ -16,6 +17,14 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_x660l"]
 size = Vector2(2359, 1431)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dmm6e"]
+shader = ExtResource("1_tlqso")
+shader_parameter/colorreduceR = 4.0
+shader_parameter/colorreduceG = 4.0
+shader_parameter/colorreduceB = 4.0
+shader_parameter/colorStrength = 0.66
+shader_parameter/colorAdd = 0.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_7w4bu"]
 shader = ExtResource("1_tlqso")
@@ -123,15 +132,6 @@ script = ExtResource("1_8c8no")
 position = Vector2(1169.5, 705.5)
 shape = SubResource("RectangleShape2D_x660l")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1234204621]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0.36225006, 0.315, 0.45, 1)
-
 [node name="Player#TextureRect" type="TextureRect" parent="." unique_id=420429723]
 visible = false
 modulate = Color(0.36352, 0.3552, 0.48, 1)
@@ -143,6 +143,27 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.13, 0.13)
+expand_mode = 1
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=986952196]
+layer = -1
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1234204621]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.36225006, 0.315, 0.45, 1)
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=788939492]
+material = SubResource("ShaderMaterial_dmm6e")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_dmm6e")
 expand_mode = 1
 
 [node name="TextureRect2" type="TextureRect" parent="." unique_id=1197318443]
@@ -213,10 +234,6 @@ mouse_filter = 2
 [node name="Control" parent="Windows" unique_id=602759468 instance=ExtResource("6_x660l")]
 layout_mode = 1
 scene = "res://scenes/apps/tutorial/tutorial.tscn"
-
-[node name="Application" parent="Windows" unique_id=1505417468 instance=ExtResource("6_x660l")]
-layout_mode = 1
-scene = "uid://dfjk3r1lsd7i8"
 
 [node name="objects" type="Node2D" parent="." unique_id=651193975]
 
