@@ -186,13 +186,13 @@ transform = Transform3D(0.99999964, 0, 0, 0, 0.99999964, 0, 0, 0, 1, 0, 0, 0)
 [node name="left leg" parent="Player/SubViewport/Node3D" parent_id_path=PackedInt32Array(1401127334, 1438825571) index="2" unique_id=528099174]
 transform = Transform3D(0.9895803, 0.1439759, 0, -0.1439759, 0.9895803, 0, 0, 0, 1, 0, 0, 0)
 
-[node name="TextureRect" parent="Player" index="2" unique_id=1031087902]
+[node name="TextureRect" parent="Player" index="3" unique_id=1031087902]
 texture = SubResource("ViewportTexture_eexp4")
 
-[node name="AnimationTree" parent="Player" index="3" unique_id=938827342]
+[node name="AnimationTree" parent="Player" index="4" unique_id=938827342]
 tree_root = SubResource("AnimationNodeStateMachine_bpjb1")
 
-[node name="Camera2D" parent="Player" index="4" unique_id=1236330716]
+[node name="Camera2D" parent="Player" index="5" unique_id=1236330716]
 zoom = Vector2(0.75, 0.75)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1406417030]

@@ -26,7 +26,7 @@ line_spacing = -6.09
 font = ExtResource("6_8rwra")
 font_size = 15
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_ds5vu"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kkppt"]
 resource_local_to_scene = true
 shader = ExtResource("6_0n2e4")
 shader_parameter/alpha = 1.0
@@ -59,7 +59,7 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_25n1t"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_5uw0e"]
 viewport_path = NodePath("SubViewport")
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ow0dq"]
@@ -151,7 +151,7 @@ advance_expression = "floordash == 0 or is_on_floor()"
 advance_mode = 2
 advance_expression = "sneak and is_on_floor()"
 
-[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_m2dk5"]
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_wlb3m"]
 resource_local_to_scene = true
 states/BlendSpace1D/node = SubResource("AnimationNodeBlendSpace1D_xgwla")
 states/BlendSpace1D/position = Vector2(506.1572, -38.682613)
@@ -441,7 +441,7 @@ label_settings = SubResource("LabelSettings_mfduq")
 
 [node name="TextureRect" parent="Control/Fileicon" index="3" unique_id=1408260324]
 modulate = Color(1, 0, 0, 1)
-material = SubResource("ShaderMaterial_ds5vu")
+material = SubResource("ShaderMaterial_kkppt")
 
 [node name="TextEdit" parent="Control/Fileicon" index="5" unique_id=1716192172]
 visible = false
@@ -510,10 +510,10 @@ modulate = Color(2.5203042, 2.5203042, 2.5203042, 1)
 light_mask = 0
 visibility_layer = 7
 material = null
-texture = SubResource("ViewportTexture_25n1t")
+texture = SubResource("ViewportTexture_5uw0e")
 
 [node name="AnimationTree" parent="Player" index="4" unique_id=938827342]
-tree_root = SubResource("AnimationNodeStateMachine_m2dk5")
+tree_root = SubResource("AnimationNodeStateMachine_wlb3m")
 
 [node name="Camera2D" parent="Player" index="5" unique_id=1236330716]
 enabled = false
@@ -545,17 +545,10 @@ color = Color(0.42, 0.42, 0.42, 1)
 position = Vector2(32, 50)
 side = 3
 
-[node name="Sprite2D" parent="Reflector" index="0" unique_id=817012396]
-rotation = -0.36651915
-
-[node name="Sprite2D2" parent="Reflector" index="1" unique_id=143120827]
-rotation = -0.36651915
-
 [node name="Sprite2D3" parent="Reflector" index="2" unique_id=461678812]
 rotation = 4.712389
 
 [node name="PointLight2D" parent="Reflector" index="3" unique_id=82084501]
-rotation = -1.9373155
 energy = 32.0
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Reflector" unique_id=1876396886]
@@ -591,13 +584,13 @@ rotationn = 189
 
 [node name="Sprite2D" parent="Reflector6" index="0" unique_id=817012396]
 modulate = Color(0, 1, 0.6500001, 1)
-rotation = 2.6179938
+rotation = 3.2986722
 
 [node name="Sprite2D2" parent="Reflector6" index="1" unique_id=143120827]
-rotation = 2.6179938
+rotation = 3.2986722
 
 [node name="PointLight2D" parent="Reflector6" index="3" unique_id=82084501]
-rotation = 1.0471976
+rotation = 1.727876
 color = Color(0, 1, 0.6500001, 1)
 energy = 8.62
 texture_scale = 21.91
@@ -609,13 +602,13 @@ rotationn = 147
 
 [node name="Sprite2D" parent="Reflector7" index="0" unique_id=817012396]
 modulate = Color(0.99389285, 0.2646028, 3.85046e-07, 1)
-rotation = 0.38397244
+rotation = 2.565634
 
 [node name="Sprite2D2" parent="Reflector7" index="1" unique_id=143120827]
-rotation = 0.38397244
+rotation = 2.565634
 
 [node name="PointLight2D" parent="Reflector7" index="3" unique_id=82084501]
-rotation = -1.1868238
+rotation = 0.99483764
 color = Color(0.99389285, 0.2646028, 3.85046e-07, 1)
 energy = 40.0
 texture_scale = 21.91
