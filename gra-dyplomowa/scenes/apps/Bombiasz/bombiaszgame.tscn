@@ -277,7 +277,7 @@ offset_bottom = 20.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_2q2hn")
 
 [node name="Leveldata" parent="." unique_id=1345651821 instance=ExtResource("1_edujk")]
-scenesize = Vector2(500, 500)
+scenesize = Vector2(350, 375)
 windowname = "file"
 type = "minigame"
 

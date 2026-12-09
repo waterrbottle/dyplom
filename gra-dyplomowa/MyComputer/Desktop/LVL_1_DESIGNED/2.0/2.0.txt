@@ -1,6 +1,6 @@
 app-redirect
 scene
-uid://c6lhj0ku42j6t
+uid://wqxjksxwvt0x
 icon
 res://assets/images/apps/bombiasz/bomboicona..png
 name

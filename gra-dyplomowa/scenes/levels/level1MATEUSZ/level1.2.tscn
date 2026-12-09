@@ -179,7 +179,7 @@ physics_layer_0/collision_mask = 3
 sources/1 = SubResource("TileSetAtlasSource_1nmap")
 sources/0 = SubResource("TileSetAtlasSource_gjovq")
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_e4b6b"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_21eqh"]
 resource_local_to_scene = true
 size = Vector2(84, 28)
 
@@ -190,7 +190,7 @@ colors = PackedColorArray(0.099999905, 0, 1, 1, 0.4, 0, 0.3533333, 1)
 [sub_resource type="GradientTexture1D" id="GradientTexture1D_bp5kr"]
 gradient = SubResource("Gradient_6jbel")
 
-[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_21eqh"]
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_fcwvs"]
 resource_local_to_scene = true
 lifetime_randomness = 1.0
 particle_flag_disable_z = true
@@ -203,7 +203,7 @@ gravity = Vector3(0, -40, 0)
 scale_min = 0.5
 color_initial_ramp = SubResource("GradientTexture1D_bp5kr")
 
-[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_fcwvs"]
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_e4wi0"]
 resource_local_to_scene = true
 lifetime_randomness = 1.0
 particle_flag_disable_z = true
@@ -438,16 +438,16 @@ _data = {
 &"movingplatform": SubResource("Animation_1mbfy")
 }
 
-[sub_resource type="Resource" id="Resource_yr4jf"]
+[sub_resource type="Resource" id="Resource_ve1ro"]
 resource_local_to_scene = true
 script = ExtResource("9_wauiq")
-max_health = 5
+max_health = 3
 metadata/_custom_type_script = "uid://powq1usgpexu"
 
-[sub_resource type="Resource" id="Resource_inxl6"]
+[sub_resource type="Resource" id="Resource_rmhqv"]
 resource_local_to_scene = true
 script = ExtResource("9_wauiq")
-max_health = 5
+max_health = 3
 metadata/_custom_type_script = "uid://powq1usgpexu"
 
 [node name="Level1Side2" type="Node2D" unique_id=855507241]
@@ -494,13 +494,13 @@ offset_right = 612.0
 offset_bottom = 480.0
 
 [node name="CollisionShape2D" parent="Corruptionsqr/Area2D" parent_id_path=PackedInt32Array(959051083, 1449566425) index="0" unique_id=1009754983]
-shape = SubResource("RectangleShape2D_e4b6b")
+shape = SubResource("RectangleShape2D_21eqh")
 
 [node name="GPUParticles2D4" parent="Corruptionsqr" index="1" unique_id=1334452865]
-process_material = SubResource("ParticleProcessMaterial_21eqh")
+process_material = SubResource("ParticleProcessMaterial_fcwvs")
 
 [node name="GPUParticles2D3" parent="Corruptionsqr" index="2" unique_id=1455069766]
-process_material = SubResource("ParticleProcessMaterial_fcwvs")
+process_material = SubResource("ParticleProcessMaterial_e4wi0")
 
 [node name="Damagerbasic" parent="Corruptionsqr/extentions/damagers" parent_id_path=PackedInt32Array(959051083, 2081868638) index="0" unique_id=1209103094 node_paths=PackedStringArray("teleportMarker")]
 teleportAfterDamage = true
@@ -521,13 +521,13 @@ root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_ihcn4")
 autoplay = &"movingplatform"
 
-[node name="Dvd" parent="." unique_id=68257720 instance=ExtResource("8_tb3y1")]
+[node name="Dvd1" parent="." unique_id=68257720 instance=ExtResource("8_tb3y1")]
 position = Vector2(-1700, 248)
-EnemyStats = SubResource("Resource_yr4jf")
+EnemyStats = SubResource("Resource_ve1ro")
 
-[node name="Dvd3" parent="." unique_id=408220659 instance=ExtResource("8_tb3y1")]
+[node name="Dvd2" parent="." unique_id=408220659 instance=ExtResource("8_tb3y1")]
 position = Vector2(-2169, 120)
-EnemyStats = SubResource("Resource_inxl6")
+EnemyStats = SubResource("Resource_rmhqv")
 
 [node name="Key" parent="." unique_id=1505406799 instance=ExtResource("10_wauiq")]
 position = Vector2(-2303, -48)
