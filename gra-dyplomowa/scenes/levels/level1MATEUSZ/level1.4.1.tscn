@@ -252,13 +252,6 @@ type = "normal"
 
 [node name="MovementDasher" parent="Arena/1/Czarek/extentions/movement" parent_id_path=PackedInt32Array(1088395146, 252619256) index="0" unique_id=1003286378]
 gravity = 0.0
-jumpOnCharge = true
-jumpPower = -100
-jumpOnlyWhenPlayerAbove = false
-doNegativeJump = true
-
-[node name="dashtimer" parent="Arena/1/Czarek/extentions/movement/MovementDasher" index="0" unique_id=868788424]
-wait_time = 0.2
 
 [node name="2" type="Node2D" parent="Arena" unique_id=34427755]
 
