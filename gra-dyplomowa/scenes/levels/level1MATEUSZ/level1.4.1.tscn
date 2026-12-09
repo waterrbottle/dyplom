@@ -11,7 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://uq8a5lb2xq4o" path="res://objects/itemobject/items/key.tscn" id="9_62xyo"]
 [ext_resource type="PackedScene" uid="uid://dpox42dqsw7fu" path="res://objects/enemies/dvd/dvd.tscn" id="9_g8kpa"]
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_tmbop"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_g8kpa"]
 viewport_path = NodePath("SubViewport")
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ow0dq"]
@@ -103,7 +103,7 @@ advance_expression = "floordash == 0 or is_on_floor()"
 advance_mode = 2
 advance_expression = "sneak and is_on_floor()"
 
-[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_62xyo"]
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_e18ys"]
 resource_local_to_scene = true
 states/BlendSpace1D/node = SubResource("AnimationNodeBlendSpace1D_xgwla")
 states/BlendSpace1D/position = Vector2(506.1572, -38.682613)
@@ -177,6 +177,18 @@ physics_layer_0/collision_mask = 3
 sources/1 = SubResource("TileSetAtlasSource_62xyo")
 sources/0 = SubResource("TileSetAtlasSource_tmbop")
 
+[sub_resource type="Resource" id="Resource_hhy08"]
+resource_local_to_scene = true
+script = ExtResource("6_w5uqj")
+max_health = 5
+metadata/_custom_type_script = "uid://powq1usgpexu"
+
+[sub_resource type="Resource" id="Resource_cue5n"]
+resource_local_to_scene = true
+script = ExtResource("6_w5uqj")
+max_health = 5
+metadata/_custom_type_script = "uid://powq1usgpexu"
+
 [sub_resource type="Resource" id="Resource_bqtdx"]
 resource_local_to_scene = true
 script = ExtResource("6_w5uqj")
@@ -189,49 +201,37 @@ script = ExtResource("6_w5uqj")
 max_health = 5
 metadata/_custom_type_script = "uid://powq1usgpexu"
 
-[sub_resource type="Resource" id="Resource_g8kpa"]
-resource_local_to_scene = true
-script = ExtResource("6_w5uqj")
-max_health = 5
-metadata/_custom_type_script = "uid://powq1usgpexu"
-
-[sub_resource type="Resource" id="Resource_e18ys"]
-resource_local_to_scene = true
-script = ExtResource("6_w5uqj")
-max_health = 5
-metadata/_custom_type_script = "uid://powq1usgpexu"
-
-[sub_resource type="Resource" id="Resource_hhy08"]
-resource_local_to_scene = true
-script = ExtResource("6_w5uqj")
-max_health = 3
-metadata/_custom_type_script = "uid://powq1usgpexu"
-
-[sub_resource type="Resource" id="Resource_cue5n"]
-resource_local_to_scene = true
-script = ExtResource("6_w5uqj")
-max_health = 3
-metadata/_custom_type_script = "uid://powq1usgpexu"
-
 [sub_resource type="Resource" id="Resource_a8vdm"]
 resource_local_to_scene = true
 script = ExtResource("6_w5uqj")
-max_health = 5
+max_health = 3
 metadata/_custom_type_script = "uid://powq1usgpexu"
 
 [sub_resource type="Resource" id="Resource_r8qj8"]
 resource_local_to_scene = true
 script = ExtResource("6_w5uqj")
-max_health = 5
+max_health = 3
 metadata/_custom_type_script = "uid://powq1usgpexu"
 
 [sub_resource type="Resource" id="Resource_qi0bf"]
 resource_local_to_scene = true
 script = ExtResource("6_w5uqj")
-max_health = 3
+max_health = 5
 metadata/_custom_type_script = "uid://powq1usgpexu"
 
 [sub_resource type="Resource" id="Resource_s8j0c"]
+resource_local_to_scene = true
+script = ExtResource("6_w5uqj")
+max_health = 5
+metadata/_custom_type_script = "uid://powq1usgpexu"
+
+[sub_resource type="Resource" id="Resource_sq6gj"]
+resource_local_to_scene = true
+script = ExtResource("6_w5uqj")
+max_health = 3
+metadata/_custom_type_script = "uid://powq1usgpexu"
+
+[sub_resource type="Resource" id="Resource_nft86"]
 resource_local_to_scene = true
 script = ExtResource("6_w5uqj")
 max_health = 3
@@ -252,10 +252,10 @@ transform = Transform3D(0.9999997, 0, 0, 0, 0.9999997, 0, 0, 0, 1, 0, 0, 0)
 transform = Transform3D(0.99999976, 0, 0, 0, 0.99999976, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="TextureRect" parent="Player" index="3" unique_id=1031087902]
-texture = SubResource("ViewportTexture_tmbop")
+texture = SubResource("ViewportTexture_g8kpa")
 
 [node name="AnimationTree" parent="Player" index="4" unique_id=938827342]
-tree_root = SubResource("AnimationNodeStateMachine_62xyo")
+tree_root = SubResource("AnimationNodeStateMachine_e18ys")
 
 [node name="Camera2D" parent="Player" index="5" unique_id=1236330716]
 zoom = Vector2(0.75, 0.75)
@@ -275,7 +275,7 @@ tile_set = ExtResource("8_62xyo")
 visible = false
 position = Vector2(-246.99998, 912.99994)
 scale = Vector2(2.62, 2.62)
-EnemyStats = SubResource("Resource_bqtdx")
+EnemyStats = SubResource("Resource_hhy08")
 
 [node name="Stats" parent="Michas3" index="5" unique_id=1620432705]
 entity = "MICHALINA.cxe"
@@ -291,7 +291,7 @@ modulate = Color(18.892157, 2.0103302, 2.0103302, 1)
 visible = false
 position = Vector2(66, 891)
 scale = Vector2(2, 2)
-EnemyStats = SubResource("Resource_3rmk0")
+EnemyStats = SubResource("Resource_cue5n")
 
 [node name="Sprite2D" parent="Dvd" index="0" unique_id=1020662069]
 modulate = Color(0.9599071, 0, 0.09894169, 1)
@@ -309,29 +309,24 @@ wallnode = NodePath("../TileMapLayer2")
 
 [node name="Michas" parent="Arena/1" unique_id=375417593 instance=ExtResource("5_bfpmf")]
 position = Vector2(-247, 3)
-EnemyStats = SubResource("Resource_g8kpa")
+EnemyStats = SubResource("Resource_bqtdx")
 
 [node name="Michas2" parent="Arena/1" unique_id=88816307 instance=ExtResource("5_bfpmf")]
 position = Vector2(248, 8)
-EnemyStats = SubResource("Resource_e18ys")
-
-type = "normal"
-
-[node name="MovementDasher" parent="Arena/1/Czarek/extentions/movement" parent_id_path=PackedInt32Array(1088395146, 252619256) index="0" unique_id=1003286378]
-gravity = 0.0
+EnemyStats = SubResource("Resource_3rmk0")
 
 [node name="2" type="Node2D" parent="Arena" unique_id=34427755]
 
 [node name="Dvd" parent="Arena/2" unique_id=68257720 instance=ExtResource("9_g8kpa")]
 position = Vector2(384, -29)
-EnemyStats = SubResource("Resource_hhy08")
+EnemyStats = SubResource("Resource_a8vdm")
 
 [node name="Movementfloat" parent="Arena/2/Dvd/extentions/movement" parent_id_path=PackedInt32Array(68257720, 1627008171) index="0" unique_id=1004497749]
 speed = 150.0
 
 [node name="Dvd2" parent="Arena/2" unique_id=2133455599 instance=ExtResource("9_g8kpa")]
 position = Vector2(-384, -29)
-EnemyStats = SubResource("Resource_cue5n")
+EnemyStats = SubResource("Resource_r8qj8")
 
 [node name="Movementfloat" parent="Arena/2/Dvd2/extentions/movement" parent_id_path=PackedInt32Array(2133455599, 1627008171) index="0" unique_id=1004497749]
 speed = 150.0
@@ -340,22 +335,22 @@ speed = 150.0
 
 [node name="Michas4" parent="Arena/3" unique_id=2140165586 instance=ExtResource("5_bfpmf")]
 position = Vector2(-247, 3)
-EnemyStats = SubResource("Resource_a8vdm")
+EnemyStats = SubResource("Resource_qi0bf")
 
 [node name="Michas5" parent="Arena/3" unique_id=1688969240 instance=ExtResource("5_bfpmf")]
 position = Vector2(248, 8)
-EnemyStats = SubResource("Resource_r8qj8")
+EnemyStats = SubResource("Resource_s8j0c")
 
 [node name="Dvd3" parent="Arena/3" unique_id=1636885639 instance=ExtResource("9_g8kpa")]
 position = Vector2(384, -29)
-EnemyStats = SubResource("Resource_qi0bf")
+EnemyStats = SubResource("Resource_sq6gj")
 
 [node name="Movementfloat" parent="Arena/3/Dvd3/extentions/movement" parent_id_path=PackedInt32Array(1636885639, 1627008171) index="0" unique_id=1004497749]
 speed = 150.0
 
 [node name="Dvd4" parent="Arena/3" unique_id=781284749 instance=ExtResource("9_g8kpa")]
 position = Vector2(-384, -29)
-EnemyStats = SubResource("Resource_s8j0c")
+EnemyStats = SubResource("Resource_nft86")
 
 [node name="Movementfloat" parent="Arena/3/Dvd4/extentions/movement" parent_id_path=PackedInt32Array(781284749, 1627008171) index="0" unique_id=1004497749]
 speed = 150.0
