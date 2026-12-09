@@ -46,6 +46,7 @@ func remove_last_directory(path: String) -> String:
 	return base_dir
 
 func fileopening(n):
+
 	print("FAGDSHFDSHGSHJSHFGSFHF")
 	if mode == "windowed":
 		if n.type == "folder":
@@ -81,6 +82,7 @@ func fileopening(n):
 			var file = FileAccess.open(dirstring + n.get_child(1).text, FileAccess.READ)
 			if n.subtype == "text":
 				var content = file.get_as_text()
+				
 				Global.addwindow({"scene": "uid://ccg2insd1jt0s", "name": n.get_child(1).text, "data":{"text": content, "canSave": true, "savePath": dirstring + n.get_child(1).text},"loc": null})
 				
 			if n.subtype == "image":

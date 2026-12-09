@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://tkl88vheirls"]
 
 [ext_resource type="Texture2D" uid="uid://ce65cm4meiln3" path="res://assets/images/crashatro/perfect-green-grass-optimized.png" id="1_2hf8k"]
-[ext_resource type="Script" uid="uid://chp8v3wa8q3na" path="res://objects/3way/3_way.gd" id="1_uhwoi"]
+[ext_resource type="Script" uid="uid://chp8v3wa8q3na" path="res://scenes/apps/3way/3_way.gd" id="1_uhwoi"]
 [ext_resource type="PackedScene" uid="uid://d1gv3i22pbqa2" path="res://scenes/apps/crashatro/card.tscn" id="2_uhwoi"]
 [ext_resource type="FontFile" uid="uid://bh8by4nhlf6md" path="res://assets/Jersey_15/Jersey15-Regular.ttf" id="3_rsatu"]
 [ext_resource type="PackedScene" uid="uid://b3fu3b6u6nyfu" path="res://objects/leveldata.tscn" id="5_dphkq"]

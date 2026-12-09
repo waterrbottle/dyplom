@@ -101,8 +101,9 @@ func _input(event: InputEvent) -> void:
 
 
 func despawn_character_from_all():
+	
 	if scenepath.get_child(0).get_node("Leveldata").type == "level":
-		if active == true:
+		if scenepath.get_child(0).get_node("Player").active == true:
 			scenepath.get_child(0).get_node("Player").despawn()
 func character_teleportation_handler():
 	if active == false:

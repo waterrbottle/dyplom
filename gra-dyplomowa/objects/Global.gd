@@ -9,6 +9,7 @@ var qtopen = false
 var activetype =""
 var lockinput = false
 var item = ""
+var coins = 0
 signal deferred
 
 func wait_deferred() -> Signal:
@@ -62,7 +63,7 @@ func _process(delta: float) -> void:
 			if n.appscene.get_node("Leveldata").type == "level":
 				n.queue_free()
 		addwindow({"scene": "uid://8ogs475b2e7p", "name": "Data Overflow", "data": {"text": "you run out of lives", "bug": false, "image": "uid://tks5bgimi0am" }, "loc": null})
-		get_node("/root/MyComputer/Player").set_deferred("active", true)
+		get_node("/root/MyComputer/Player").spawn()     #set_deferred("active", true)
 		ondesktop=true
 
 		playervars["health"] = 100

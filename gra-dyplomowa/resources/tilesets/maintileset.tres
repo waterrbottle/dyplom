@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://ctt522uyt37f1" path="res://assets/images/tiles/bardzo rozwalony tile.png" id="1_uia14"]
 [ext_resource type="Texture2D" uid="uid://d8h710hmn2rb" path="res://assets/images/tiles/tile.png" id="2_781lj"]
+[ext_resource type="PackedScene" uid="uid://7wg7b5ds06tg" path="res://objects/coin/coin.tscn" id="3_781lj"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_07dy8"]
 texture = ExtResource("1_uia14")
@@ -52,6 +53,10 @@ texture_region_size = Vector2i(32, 32)
 3:4/0 = 0
 4:4/0 = 0
 
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_jpnc7"]
+resource_name = "obj"
+scenes/1/scene = ExtResource("3_781lj")
+
 [resource]
 tile_size = Vector2i(32, 32)
 occlusion_layer_0/light_mask = 1
@@ -59,3 +64,4 @@ physics_layer_0/collision_layer = 4
 physics_layer_0/collision_mask = 3
 sources/1 = SubResource("TileSetAtlasSource_3gp1u")
 sources/0 = SubResource("TileSetAtlasSource_07dy8")
+sources/2 = SubResource("TileSetScenesCollectionSource_jpnc7")

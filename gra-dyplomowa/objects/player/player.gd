@@ -316,6 +316,7 @@ func die():
  
 func despawn():
 	active = false
+	
 	$AnimationPlayer.play("despawn")
 	wallfever = false
 	$abilities/Wallfever/GPUParticles2D.emitting=false
@@ -324,13 +325,16 @@ func despawn():
 	add_child(inst)
 	
 func spawn():
+	if active == false:
+		$AnimationPlayer.play_backwards("despawn")
+		var inst = particlescene.instantiate()
+		inst.emitting = true
 	active = true
-	$AnimationPlayer.play_backwards("despawn")
-	var inst = particlescene.instantiate()
-	inst.emitting = true
+	$dmg.play("RESET")
 	#add_child(inst)
 
 func damage(amount: int, kb: Vector2):
+	$dmg.stop()
 	$dmg.play("dmg")
 	$ouch.play()
 	velocity.x = kb.x

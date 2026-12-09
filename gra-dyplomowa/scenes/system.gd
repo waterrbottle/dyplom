@@ -83,9 +83,11 @@ func _on_desktopfocus_pressed() -> void:
 	Global.activetype = "desktop"
 	for n in $Windows.get_children():
 		n.despawn_character_from_all()
+	if Global.ondesktop == false:
+		$Player.spawn()
 	for n in $Windows.get_children():
-		if Global.ondesktop == false:
-			$Player.spawn()
+		
+		
 		n.active = false
 	Global.ondesktop = true
 	$desktopfocus.mouse_filter=2

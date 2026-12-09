@@ -157,6 +157,7 @@ grow_vertical = 2
 color = Color(0.36225006, 0.315, 0.45, 1)
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=788939492]
+visible = false
 material = SubResource("ShaderMaterial_dmm6e")
 anchors_preset = 15
 anchor_right = 1.0

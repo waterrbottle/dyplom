@@ -2678,7 +2678,7 @@ shader_parameter/scanline_strength = 0.18
 shader_parameter/local_warp_strength = 0.14
 shader_parameter/flip_chance = 0.0
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_h10mv"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_7bqtf"]
 viewport_path = NodePath("SubViewport")
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ow0dq"]
@@ -3127,8 +3127,8 @@ offset_right = 35.0
 offset_bottom = 35.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(0.5, 0)
-texture = SubResource("ViewportTexture_h10mv")
+pivot_offset_ratio = Vector2(0.5, 0.6)
+texture = SubResource("ViewportTexture_7bqtf")
 expand_mode = 1
 
 [node name="AnimationTree" type="AnimationTree" parent="." unique_id=938827342]
