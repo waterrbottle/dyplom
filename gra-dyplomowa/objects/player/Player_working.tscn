@@ -3137,6 +3137,7 @@ tree_root = SubResource("AnimationNodeStateMachine_2hs0m")
 advance_expression_base_node = NodePath("..")
 anim_player = NodePath("../SubViewport/AnimationPlayer")
 parameters/BlendSpace1D/blend_position = -0.006148696
+parameters/BlendSpace1D/observer = null
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1236330716]
 

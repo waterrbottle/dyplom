@@ -13,17 +13,17 @@ uniform sampler2D colorCurve;
 
 
 void fragment() {
-    vec2 snapped_uv = floor(UV / pixel_size) * pixel_size;
+	vec2 snapped_uv = floor(UV / pixel_size) * pixel_size;
 
-    float dist = length(position - snapped_uv) + (texture(noiseTexture, snapped_uv).b) * burnMult;
-    float mask = clamp((dist - (radius - borderWidth)) / (2.0 * borderWidth), 0.0, 1.0);
-    mask = 1.0 - mask;
-    mask = floor(mask * blend_steps) / blend_steps;
+	float dist = length(position - snapped_uv) + (texture(noiseTexture, snapped_uv).b) * burnMult;
+	float mask = clamp((dist - (radius - borderWidth)) / (2.0 * borderWidth), 0.0, 1.0);
+	mask = 1.0 - mask;
+	mask = floor(mask * blend_steps) / blend_steps;
 	
-    vec4 curve_value = texture(colorCurve, vec2(mask, 0.0));
-    
-    float blendMask = pow(mask, 0.1); 
-    COLOR.rgb = mix(COLOR.rgb, curve_value.rgb, blendMask);
-    
+	vec4 curve_value = texture(colorCurve, vec2(mask, 0.0));
+	
+	float blendMask = pow(mask, 0.1); 
+	COLOR.rgb = mix(COLOR.rgb, curve_value.rgb, blendMask);
+	
 	COLOR.a *= min(COLOR.a,1.0-(float(dist<radius)));
 }

@@ -1,15 +1,15 @@
-[gd_scene load_steps=2 format=3 uid="uid://du2ep10ym0hcu"]
+[gd_scene format=3 uid="uid://du2ep10ym0hcu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mf4mk"]
 
-[node name="Test" type="Node2D"]
+[node name="Test" type="Node2D" unique_id=1224861180]
 
-[node name="AnimatableBody2D" type="AnimatableBody2D" parent="."]
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=630093768]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=72456836]
 shape = SubResource("RectangleShape2D_mf4mk")
 
-[node name="ColorRect" type="ColorRect" parent="AnimatableBody2D"]
+[node name="ColorRect" type="ColorRect" parent="AnimatableBody2D" unique_id=1274533646]
 offset_left = -10.0
 offset_top = -12.0
 offset_right = 11.0

@@ -1,4 +1,4 @@
-[gd_scene load_steps=3 format=3 uid="uid://08v0pea6ht4r"]
+[gd_scene format=3 uid="uid://08v0pea6ht4r"]
 
 [sub_resource type="GDScript" id="GDScript_vu45j"]
 script/source = "extends CharacterBody2D
@@ -47,13 +47,13 @@ func _physics_process(delta: float) -> void:
 [sub_resource type="CircleShape2D" id="CircleShape2D_vu45j"]
 radius = 19.105
 
-[node name="Character" type="CharacterBody2D"]
+[node name="Character" type="CharacterBody2D" unique_id=581790352]
 script = SubResource("GDScript_vu45j")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=305068349]
 shape = SubResource("CircleShape2D_vu45j")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1028423319]
 offset_left = -20.0
 offset_top = -20.0
 offset_right = 20.0

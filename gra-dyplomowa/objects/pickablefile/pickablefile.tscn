@@ -32,7 +32,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("3_pt4aj")
 }],
-"loop": true,
+"loop": 1,
 "name": &"audio",
 "speed": 5.0
 }, {
@@ -40,7 +40,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("4_k0gw1")
 }],
-"loop": true,
+"loop": 1,
 "name": &"bombiasz",
 "speed": 5.0
 }, {
@@ -48,7 +48,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("2_q5jqs")
 }],
-"loop": true,
+"loop": 1,
 "name": &"corruptedfolder",
 "speed": 5.0
 }, {
@@ -56,7 +56,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("3_j0i51")
 }],
-"loop": true,
+"loop": 1,
 "name": &"document",
 "speed": 5.0
 }, {
@@ -64,7 +64,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("4_xdt60")
 }],
-"loop": true,
+"loop": 1,
 "name": &"folder",
 "speed": 5.0
 }, {
@@ -72,7 +72,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_k0gw1")
 }],
-"loop": true,
+"loop": 1,
 "name": &"health",
 "speed": 5.0
 }, {
@@ -80,7 +80,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("8_r3hpj")
 }],
-"loop": true,
+"loop": 1,
 "name": &"image",
 "speed": 5.0
 }, {
@@ -88,7 +88,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("9_tql6w")
 }],
-"loop": true,
+"loop": 1,
 "name": &"unknown",
 "speed": 5.0
 }]

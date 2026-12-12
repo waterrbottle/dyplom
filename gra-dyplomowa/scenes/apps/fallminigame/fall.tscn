@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://b3fu3b6u6nyfu" path="res://objects/leveldata.tscn" id="1_al40p"]
 [ext_resource type="Script" uid="uid://ireb5d8m7wkr" path="res://scenes/apps/fallminigame/fall.gd" id="1_hl3f7"]
 [ext_resource type="FontFile" uid="uid://bh8by4nhlf6md" path="res://assets/Jersey_15/Jersey15-Regular.ttf" id="2_okeyh"]
-[ext_resource type="Texture2D" uid="uid://djcnjxnlm44ev" path="res://assets/GlucioTemplates/Glucio_Green.png" id="3_4bpe3"]
+[ext_resource type="Texture2D" uid="uid://ibdagho86ogb" path="res://assets/GlucioTemplates/Glucio_Green.png" id="3_4bpe3"]
 [ext_resource type="Texture2D" uid="uid://d22elfinooomh" path="res://assets/images/ui/windows/bgpanel.png" id="5_bvbmd"]
 [ext_resource type="Theme" uid="uid://cgmct2d0jwq0v" path="res://resources/themes/computertheme.tres" id="6_nwyv4"]
 

@@ -117,6 +117,8 @@ offset_left = 3.0
 offset_top = 2.0
 offset_right = -184.0
 offset_bottom = -43.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_fonts/normal_font = ExtResource("1_88kon")
 
 [node name="Leveldata" parent="." unique_id=1195664920 instance=ExtResource("3_uv06m")]

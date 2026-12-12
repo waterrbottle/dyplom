@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=3 uid="uid://8th8x04gfalc"]
+[gd_scene format=3 uid="uid://8th8x04gfalc"]
 
 [ext_resource type="PackedScene" uid="uid://b3fu3b6u6nyfu" path="res://objects/leveldata.tscn" id="1_1aadq"]
 [ext_resource type="FontFile" uid="uid://bh8by4nhlf6md" path="res://assets/Jersey_15/Jersey15-Regular.ttf" id="1_1m51j"]
@@ -23,6 +23,21 @@ shader_parameter/u_contrast = 0.5
 shader_parameter/u_offset = -1.81
 shader_parameter/u_dither_size = 2
 
+[sub_resource type="Animation" id="Animation_sq6sb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:material:shader_parameter/u_offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-1.81]
+}
+
 [sub_resource type="Animation" id="Animation_kn8wh"]
 resource_name = "tymus"
 length = 4.64
@@ -40,31 +55,16 @@ tracks/0/keys = {
 "values": [-1.5, 1.76]
 }
 
-[sub_resource type="Animation" id="Animation_sq6sb"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Sprite2D:material:shader_parameter/u_offset")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [-1.81]
-}
-
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_hxydp"]
 _data = {
 &"RESET": SubResource("Animation_sq6sb"),
 &"tymus": SubResource("Animation_kn8wh")
 }
 
-[node name="Healthbar" type="Node2D"]
+[node name="Healthbar" type="Node2D" unique_id=1303130785]
 script = ExtResource("1_mqvc5")
 
-[node name="ProgressBar" type="ProgressBar" parent="."]
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1803853137]
 offset_right = 400.0
 offset_bottom = 50.0
 theme_override_fonts/font = ExtResource("1_1m51j")
@@ -72,19 +72,17 @@ theme_override_styles/background = SubResource("StyleBoxFlat_1aadq")
 theme_override_styles/fill = SubResource("StyleBoxFlat_1m51j")
 value = 30.0
 
-[node name="Leveldata" parent="." instance=ExtResource("1_1aadq")]
+[node name="Leveldata" parent="." unique_id=1188268528 instance=ExtResource("1_1aadq")]
 scenesize = Vector2(400, 50)
 windowname = "healthbar.exe"
 type = "explorer"
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=561684667]
 material = SubResource("ShaderMaterial_juj71")
 position = Vector2(215, -333)
 scale = Vector2(0.92763156, 0.53956836)
 texture = ExtResource("7_8k8qr")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_hxydp")
-}
-autoplay = "tymus"
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=553794526]
+libraries/ = SubResource("AnimationLibrary_hxydp")
+autoplay = &"tymus"
